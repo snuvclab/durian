@@ -1,0 +1,56 @@
+[project]
+name = "durian"
+version = "1.0.0"
+description = "Inference code of Durian (ICLR 2026): portrait animation with attribute transfer"
+requires-python = "==3.12.*"
+dependencies = [
+    "diffusers>=0.35",
+    "einops>=0.8",
+    "huggingface-hub>=0.34",
+    "imageio[ffmpeg]>=2.37",
+    "numpy>=2",
+    "opencv-python-headless>=4.10,<5",
+    "pillow>=10",
+    "safetensors>=0.5",
+    "torch>=2.9,<2.12",
+    "torchvision>=0.24,<0.27",
+    "tqdm>=4.66",
+    "transformers>=4.56,<5",
+    # imported by LivePortrait
+    "onnx>=1.17",
+    "onnxruntime>=1.20",
+    "pykalman>=0.10",
+    "pyyaml>=6",
+    "requests>=2.32",
+    "rich>=13",
+    "scikit-image>=0.24",
+    "scipy>=1.13",
+    "tyro>=0.9",
+]
+
+[project.optional-dependencies]
+demo = ["gradio>=5", "spaces>=0.40"]
+
+[tool.uv]
+package = false
+
+# PyTorch with CUDA on Linux and Windows; the default build on macOS.
+[tool.uv.sources]
+torch = [
+    { index = "cuda-x86", marker = "sys_platform != 'darwin' and platform_machine != 'aarch64'" },
+    { index = "cuda-arm", marker = "sys_platform == 'linux' and platform_machine == 'aarch64'" },
+]
+torchvision = [
+    { index = "cuda-x86", marker = "sys_platform != 'darwin' and platform_machine != 'aarch64'" },
+    { index = "cuda-arm", marker = "sys_platform == 'linux' and platform_machine == 'aarch64'" },
+]
+
+[[tool.uv.index]]
+name = "cuda-x86"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[[tool.uv.index]]
+name = "cuda-arm"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

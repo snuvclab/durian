@@ -1,0 +1,94 @@
+Durian
+Copyright 2026 The Durian Authors
+
+Durian is licensed under the Academic Research License 1.0 (LICENSE), except for the parts below.
+
+It contains code adapted from these projects under the Apache License, Version 2.0 (LICENSE-APACHE):
+
+Diffusers (https://github.com/huggingface/diffusers), Copyright The HuggingFace Team
+AnimateDiff (https://github.com/guoyww/AnimateDiff)
+    durian/unet.py, durian/pipeline.py
+IP-Adapter (https://github.com/tencent-ailab/IP-Adapter)
+    durian/identity.py
+
+and from this project under the BSD 3-Clause License:
+
+MagicAnimate (https://github.com/magic-research/magic-animate), Copyright 2023 MagicAnimate Team
+    durian/unet.py, durian/pipeline.py
+
+and from this project under the MIT License:
+
+Champ (https://github.com/fudan-generative-vision/champ), Copyright (c) 2024 Fusion Lab: Generative Vision Lab of Fudan University
+    PoseEncoder in durian/unet.py
+
+and from this project under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/):
+
+Sapiens (https://github.com/facebookresearch/sapiens), Copyright Meta Platforms, Inc. and affiliates
+    durian/sapiens.py
+
+The released weights have these origins:
+
+denoiser, face_reference, attribute_reference: trained from Paint-by-Example (https://huggingface.co/Fantasy-Studio/Paint-by-Example).
+    The use restrictions of the CreativeML Open RAIL-M license (https://huggingface.co/spaces/CompVis/stable-diffusion-license) also apply to them.
+pose_encoder: trained from Champ (MIT License).
+face_parser: the Sapiens-1B face segmentation model by Meta, stored as float16 with other tensor names. It stays under CC BY-NC 4.0.
+
+The program downloads these files, which keep their own licenses:
+
+LivePortrait code and weights (MIT License), from KlingTeam/LivePortrait. They include InsightFace models.
+InsightFace antelopev2 models (non-commercial research only), from the InsightFace release
+Sapiens-1B pose model (CC BY-NC 4.0), from facebook/sapiens-pose-1b-torchscript
+RobustVideoMatting model (GPL-3.0), from the RobustVideoMatting release
+CLIP ViT-L/14, from openai/clip-vit-large-patch14
+Stable Diffusion VAE (MIT License), from stabilityai/sd-vae-ft-mse
+
+BSD 3-Clause License, for the code adapted from MagicAnimate:
+
+Copyright 2023 MagicAnimate Team All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+MIT License, for the code adapted from Champ:
+
+Copyright (c) 2024 Fusion Lab: Generative Vision Lab of Fudan University
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
