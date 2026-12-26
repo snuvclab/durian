@@ -40,8 +40,8 @@ https://github.com/user-attachments/assets/26a8e05b-060c-46d6-a7ca-c7e1287eda55
 You need about 35 GB of free disk space. An NVIDIA GPU with 16 GB of memory is recommended.
 
 ```bash
-git clone https://github.com/snuvclab/durian.git
-cd durian
+git clone https://github.com/snuvclab/Durian.git
+cd Durian
 ./install.sh        # Linux, macOS, WSL
 .\install.ps1       # Windows PowerShell
 ```

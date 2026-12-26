@@ -38,7 +38,7 @@ def animate(portrait, driving, consent, max_frames, seed, *photos):
 
 with gr.Blocks(title="Durian", delete_cache=(600, 600)) as demo:  # delete uploads and results after 10 minutes
     gr.Markdown("# Durian\nAnimate a portrait with the hair, eyeglasses, beard or hat of other photos. "
-                "[Paper](https://arxiv.org/abs/2509.04434) · [Code](https://github.com/snuvclab/durian)")
+                "[Paper](https://arxiv.org/abs/2509.04434) · [Code](https://github.com/snuvclab/Durian)")
     with gr.Row():
         with gr.Column():
             portrait = gr.Image(label="Portrait", type="pil")
