@@ -2,6 +2,8 @@
 name = "durian"
 version = "1.0.0"
 description = "Inference code of Durian (ICLR 2026): portrait animation with attribute transfer"
+license = "LicenseRef-Academic-Research-1.0"
+license-files = ["LICENSE", "LICENSE-APACHE", "NOTICE"]
 requires-python = "==3.12.*"
 dependencies = [
     "diffusers>=0.35",
